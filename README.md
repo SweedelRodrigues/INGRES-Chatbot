@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💧 INGRES Chatbot
 
-## Getting Started
+An **AI-powered chatbot** for the **India Ground Water Resource Estimation System (INGRES)** that makes groundwater data simple and accessible.  
+It answers queries in plain language, supports **multiple Indian languages**, and provides **interactive charts, graphs, and maps** for better understanding.  
 
-First, run the development server:
+---
 
-```bash
+## 🚀 Features
+- 🤖 **Ask anything, get answers** – e.g., “What is the groundwater status of Pune district?”
+- 📊 **Visual insights** – charts, graphs, and maps instead of just text
+- 🕒 **Historical comparisons** – track groundwater changes over years
+- 🌐 **Multilingual support** – ask in Hindi, Telugu, Bengali, etc.
+- 🔗 **Real-time data retrieval** – directly connected to the INGRES database
+
+---
+
+## 🌍 Impact
+- **Policymakers & Researchers** → Easier access to reliable groundwater data  
+- **Farmers & Citizens** → Simple way to check local groundwater status  
+- **CGWB & Ministry** → More user-friendly and widely used INGRES portal  
+
+---
+
+## 🛠️ Tech Stack
+- **Frontend:** Next.js, React, Tailwind CSS  
+- **Backend:** Node.js / Express (or similar API layer)  
+- **Database / Data Source:** INGRES Database, PostgreSQL (for cache/storage)  
+- **AI/ML:** NLP for Q&A, multilingual support (IndicNLP / OpenAI APIs)  
+- **Visualization:** Chart.js, D3.js, Mapbox  
+
+---
+
+## 📦 Installation
+
+To run this project locally:
+
+
+# 1. Clone the repository
+git clone https://github.com/SweedelRodrigues/INGRES-Chatbot.git
+
+# 2. Navigate to the project folder
+cd INGRES-Chatbot
+
+# 3. Install dependencies
+npm install
+# or
+yarn
+
+
+
+# 4. Start the development server
 npm run dev
 # or
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
